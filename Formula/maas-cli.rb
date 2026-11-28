@@ -2,8 +2,8 @@ class MaasCli < Formula
   desc "MAAS client CLI for macOS, forked from canonical/maas"
   homepage "https://github.com/jchacko-sre/maas-cli"
   url "ssh://git@github.com/jchacko-sre/maas-cli.git",
-      tag:      "v0.1.0",
-      revision: "c17ef25c8a05e33d538cad66f0561968ae9b9a2f"
+      tag:      "v0.2.0",
+      revision: "c26e928d2fd563f1794cafaea6eae83cb821d7a2"
   license "AGPL-3.0-only"
 
   depends_on "python@3.14"
